@@ -1,4 +1,4 @@
-import * as leia from "readline-sync";
+import leia = require("readline-sync");
 
 const cores: Set<string> = new Set<string>();
 

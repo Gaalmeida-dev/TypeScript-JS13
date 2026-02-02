@@ -1,11 +1,10 @@
-import * as leia from "readline-sync";
+import leia = require("readline-sync");
 
 const numeros: Array<number> = new Array<number>();
 
 numeros.push(5);
 numeros.push(1,5,7,9);
 
-//console.table(numeros);
 
 for(let numero of numeros){
     console.log(numero)

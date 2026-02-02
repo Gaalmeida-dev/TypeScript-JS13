@@ -1,4 +1,5 @@
-import * as leia from "readline-sync";
+import leia = require("readline-sync");
+
 
 //Definir variaveis
 const TAM: number = 10;

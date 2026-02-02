@@ -1,4 +1,4 @@
-import * as leia from 'readline-sync';
+import leia = require("readline-sync");
 
 let numero1: number;
 let numero2: number;

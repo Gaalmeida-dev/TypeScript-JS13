@@ -1,4 +1,4 @@
-import * as leia from "readline-sync";
+import leia = require("readline-sync");
 
 let cores: Array<string> = new Array<string>();
 
